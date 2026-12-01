@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kế Hoạch Học Tập 3 Năm — Dư Lã Lâm Vũ (Vũ Simp Hoshino)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- Living Ambient Mesh Gradient Orbs -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="orb orb--cyan"></div>
+    <div class="orb orb--pink"></div>
+    <div class="orb orb--teal"></div>
+    <div class="orb orb--indigo"></div>
+  </div>
+
+  <!-- Full-Screen Liquid Bubbles, Twinkling Sparkles, Ripples & Fireworks Canvas -->
+  <canvas id="liquid-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top Scroll Progress Gauge -->
+  <div class="scroll-progress-wrap" aria-hidden="true">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Fixed Floating Liquid Glass Navigation Bar -->
+  <header>
+    <nav class="top-nav" aria-label="Điều hướng chính">
+      <a href="#hero" class="nav-brand">
+        <span class="nav-logo-pill">
+          <img src="assets/logo_fpt.png" alt="FPT PolySchool Logo" />
+        </span>
+        <span class="nav-brand-txt">
+          <span class="nav-brand-title">Vũ Simp Hoshino</span>
+          <span class="nav-brand-sub">ABYDOS // KNM 101</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#hero" class="nav-link is-active">Mở đầu</a>
+        <a href="#part-1" class="nav-link">Phần 1: Bản thân</a>
+        <a href="#part-2" class="nav-link">Phần 2: Mục tiêu</a>
+        <a href="#part-3" class="nav-link">Phần 3: Hành động</a>
+        <a href="#closing" class="nav-link">Cảm ơn</a>
+      </div>
+
+      <div class="nav-controls">
+        <button type="button" id="replay-toggle-btn" class="nav-btn is-on" aria-pressed="true" title="Bật/tắt lặp lại hiệu ứng khi cuộn qua lại">
+          <span>✦</span><span class="btn-label">Lặp cuộn: BẬT</span>
+        </button>
+        <button type="button" id="theme-toggle-btn" class="nav-btn" aria-pressed="false" title="Chuyển chế độ Sáng Pearlescent / Đêm Abydos">
+          <span>☾</span><span class="btn-label">Đêm Abydos</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Right-Side Floating Section Dot Rail -->
+  <aside class="dot-rail" aria-label="Thanh chuyển nhanh các phần">
+    <button type="button" id="rail-prev" class="dot-step-btn" title="Phần trước" aria-label="Phần trước">↑</button>
+    <button type="button" class="dot-item is-active" data-label="01 • Mở đầu & Hồ sơ"></button>
+    <button type="button" class="dot-item" data-label="02 • Phần 1: Nhận thức bản thân"></button>
+    <button type="button" class="dot-item" data-label="03 • Trước khi vào Poly School"></button>
+    <button type="button" class="dot-item" data-label="04 • Thay đổi sau KNM 101"></button>
+    <button type="button" class="dot-item" data-label="05 • Ma trận SWOT"></button>
+    <button type="button" class="dot-item" data-label="06 • Bánh xe cuộc đời"></button>
+    <button type="button" class="dot-item" data-label="07 • Phần 2: Mục tiêu học tập"></button>
+    <button type="button" class="dot-item" data-label="08 • Mục tiêu Năm 1 & Năm 2"></button>
+    <button type="button" class="dot-item" data-label="09 • Mục tiêu Năm 3 Cao Đẳng"></button>
+    <button type="button" class="dot-item" data-label="10 • Tầm nhìn sau 5 năm"></button>
+    <button type="button" class="dot-item" data-label="11 • Phần 3: Kế hoạch & Kỷ luật"></button>
+    <button type="button" class="dot-item" data-label="12 • Kế hoạch Ngày / Tuần / Tháng"></button>
+    <button type="button" class="dot-item" data-label="13 • Kỷ luật & Thói quen"></button>
+    <button type="button" class="dot-item" data-label="14 • Động lực học tập"></button>
+    <button type="button" class="dot-item" data-label="15 • Lời cảm ơn"></button>
+    <button type="button" id="rail-next" class="dot-step-btn" title="Phần tiếp theo" aria-label="Phần tiếp theo">↓</button>
+  </aside>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01: COVER HERO — Profile Card + Vũ Portrait + Hoshino Whale
+         ===================================================================== -->
+    <section id="hero" class="section section--hero section--dark" data-section data-chapter="hero" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.16" style="background-image: url('assets/bg_cover.jpg');"></div>
+      <div class="section-scrim-dark"></div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-fpt-pill reveal" data-reveal="down">
+              <img src="assets/logo_fpt.png" alt="FPT POLYSCHOOL" />
+            </div>
+
+            <div class="reveal" data-reveal="up" data-delay="1">
+              <span class="lg-pill lg-pill--dark"><span data-typewriter data-tw-speed="18">ABYDOS  //  MÔN KỸ NĂNG MỀM KNM 101</span></span>
+            </div>
+
+            <h1 class="hero-title reveal" data-reveal="up" data-delay="1">
+              <span data-typewriter data-tw-speed="26" data-tw-delay="120">KẾ HOẠCH HỌC TẬP</span><br />
+              <span data-typewriter data-tw-speed="26" data-tw-delay="420">3 NĂM TẠI</span>
+              <span class="highlight"><span data-typewriter data-tw-speed="28" data-tw-delay="620">FPT POLYTECHNIC</span></span>
+            </h1>
+
+            <div class="accent-bars reveal" data-reveal="left" data-delay="2">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+
+            <div class="hero-kpi-row reveal" data-reveal="up" data-delay="2">
+              <span class="hero-kpi-chip cascade-item" style="--ci: 0">3 Năm Lộ Trình</span>
+              <span class="hero-kpi-chip hero-kpi-chip--pink cascade-item" style="--ci: 1">Làm Chủ Dòng Tiền</span>
+              <span class="hero-kpi-chip hero-kpi-chip--gold cascade-item" style="--ci: 2">+5 Năm Khởi Nghiệp</span>
+            </div>
+
+            <!-- Liquid Glass Student Profile Card -->
+            <div class="lg-glass lg-sweep lg-tilt hud-frame profile-card reveal" data-reveal="up" data-delay="3">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="hud-brackets" aria-hidden="true"></span>
+              <div class="profile-card-header">
+                <span data-typewriter data-tw-speed="20" data-tw-delay="300">THÔNG TIN SINH VIÊN  •  VŨ SIMP HOSHINO</span>
+                <img src="assets/av_summer.png" alt="Takanashi Hoshino" class="profile-card-hoshino-sticker float-med" />
+              </div>
+
+              <div class="profile-body">
+                <div class="profile-avatar-col">
+                  <div class="portrait-aura">
+                    <img
+                      src="assets/vu_circle.png"
+                      alt="Dư Lã Lâm Vũ"
+                      class="vu-portrait-circle"
+                      data-lightbox-src="assets/vu_card.png"
+                      data-lightbox-caption="Dư Lã Lâm Vũ (Vũ Simp Hoshino) — Sinh viên FPT Polytechnic"
+                    />
+                  </div>
+                  <span class="nickname-badge">Vũ Simp Hoshino</span>
+                </div>
+
+                <div class="info-grid-2x2">
+                  <div class="info-tile cascade-item" style="--ci: 0">
+                    <span class="info-tile-ico" style="background: var(--pale-cyan);">
+                      <img src="assets/ico_user.png" alt="" />
+                    </span>
+                    <div>
+                      <div class="info-tile-lbl">HỌ VÀ TÊN</div>
+                      <div class="info-tile-val">Dư Lã Lâm Vũ</div>
+                    </div>
+                  </div>
+
+                  <div class="info-tile cascade-item" style="--ci: 1">
+                    <span class="info-tile-ico" style="background: var(--pale-cyan);">
+                      <img src="assets/ico_id.png" alt="" />
+                    </span>
+                    <div>
+                      <div class="info-tile-lbl">MSSV</div>
+                      <div class="info-tile-val">TB02786</div>
+                    </div>
+                  </div>
+
+                  <div class="info-tile cascade-item" style="--ci: 2">
+                    <span class="info-tile-ico" style="background: var(--pale-pink);">
+                      <img src="assets/ico_grad.png" alt="" />
+                    </span>
+                    <div>
+                      <div class="info-tile-lbl">LỚP</div>
+                      <div class="info-tile-val">PC2203</div>
+                    </div>
+                  </div>
+
+                  <div class="info-tile cascade-item" style="--ci: 3">
+                    <span class="info-tile-ico" style="background: var(--pale-indigo);">
+                      <img src="assets/ico_teacher.png" alt="" />
+                    </span>
+                    <div>
+                      <div class="info-tile-lbl">GIẢNG VIÊN</div>
+                      <div class="info-tile-val">Thầy Nguyễn Tấn Thành</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right-halo-stage">
+            <img src="assets/hoshino_halo.png" alt="Blue Archive Halo" class="hero-halo-floating float-slow" data-scroll-spin />
+            <a href="#part-1" class="hero-scroll-cue reveal" data-reveal="zoom" data-delay="5">
+              <span>Lướt để xem lộ trình</span>
+              <span class="scroll-arrow-bounce">↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-sep" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path fill="rgba(56,189,248,0.22)" d="M0,42 C240,10 480,68 720,40 C960,12 1200,62 1440,34 L1440,72 L0,72 Z"></path>
+          <path fill="rgba(244,114,182,0.18)" d="M0,54 C320,24 640,68 960,44 C1180,28 1340,54 1440,46 L1440,72 L0,72 Z"></path>
+          <path fill="none" stroke="rgba(186,230,253,0.55)" stroke-width="1.5" d="M0,42 C240,10 480,68 720,40 C960,12 1200,62 1440,34"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02: PART 1 DIVIDER — NHẬN THỨC BẢN THÂN
+         ===================================================================== -->
+    <section id="part-1" class="section section--divider section--dark" data-section data-chapter="part-1" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.14" style="background-image: url('assets/bg_div1.jpg');"></div>
+      <div class="section-scrim-dark"></div>
+      <img src="assets/hoshino_halo.png" alt="" class="divider-halo float-slow" data-scroll-spin aria-hidden="true" />
+
+      <div class="container">
+        <div class="divider-wrap">
+          <div class="divider-watermark" aria-hidden="true">01</div>
+
+          <div class="divider-badge-row reveal" data-reveal="left">
+            <img src="assets/av_uniform.png" alt="Takanashi Hoshino" class="divider-avatar float-med" />
+            <span class="lg-pill lg-pill--dark"><span data-typewriter data-tw-speed="22">ABYDOS  //  PHẦN 01</span></span>
+            <span class="lg-pill lg-pill--dark" style="border-color: rgba(56,189,248,0.6);">01 / 03 PHẦN</span>
+          </div>
+
+          <h2 class="divider-title reveal" data-reveal="up" data-delay="1" data-typewriter data-tw-speed="30" data-tw-delay="120">NHẬN THỨC BẢN THÂN</h2>
+
+          <div class="accent-bars reveal" data-reveal="left" data-delay="2">
+            <span class="accent-bar-cyan"></span>
+            <span class="accent-bar-pink"></span>
+          </div>
+
+          <div class="divider-chips reveal" data-reveal="up" data-delay="3">
+            <a href="#before-poly" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 0">Trước &amp; Sau KNM 101</a>
+            <a href="#swot" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 1">Phân tích SWOT</a>
+            <a href="#wheel-of-life" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 2">Bánh xe cuộc đời</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-sep" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path fill="rgba(56,189,248,0.22)" d="M0,38 C280,68 580,12 880,44 C1140,66 1300,26 1440,40 L1440,72 L0,72 Z"></path>
+          <path fill="rgba(244,114,182,0.16)" d="M0,56 C360,28 740,70 1100,44 C1260,32 1370,50 1440,48 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03: TRƯỚC KHI VÀO HỌC TẠI POLY SCHOOL
+         ===================================================================== -->
+    <section id="before-poly" class="section section--light" data-section data-chapter="part-1" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_a.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 01  •  KHỞI ĐẦU</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="24">Trước Khi Vào Học Tại Poly School</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">03 / 15</span>
+        </div>
+
+        <div class="grid-2-uneven">
+          <!-- Left Ocean Liquid Glass Card -->
+          <div class="lg-glass lg-glass--ocean lg-sweep lg-tilt mood-hero-card reveal" data-reveal="left" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div>
+              <div class="mood-avatars">
+                <img src="assets/av_smile.png" alt="Hoshino Smile" class="av-lg float-med" />
+                <img src="assets/av_summer.png" alt="Hoshino Summer" class="av-md float-slow" />
+              </div>
+
+              <div style="margin-top: 18px; font-size: 0.78rem; font-weight: 800; color: var(--sky); letter-spacing: 0.08em;">
+                MÔ TẢ BẰNG 1 CÂU
+              </div>
+              <div class="mood-big-word" data-typewriter data-tw-speed="52" data-tw-delay="150">RẤT VUI</div>
+              <div class="accent-bars" style="margin-bottom: 14px;">
+                <span class="accent-bar-cyan" style="width: 68px;"></span>
+                <span class="accent-bar-pink" style="width: 28px;"></span>
+              </div>
+              <p class="mood-quote">
+                Tâm thế vui vẻ, đã có sự tự tin bên trong nhưng chưa thể hiện ra nhiều trước tập thể.
+              </p>
+            </div>
+
+            <div class="mood-stats-panel">
+              <div class="mood-stat-row cascade-item" style="--ci: 0">
+                <span>Năng lượng tích cực</span>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 90%; background: linear-gradient(90deg, var(--sky), var(--cyan));"></div>
+                </div>
+                <strong style="color: var(--sky); text-align: right;" data-count="90" data-suffix="%">90%</strong>
+              </div>
+
+              <div class="mood-stat-row cascade-item" style="--ci: 1">
+                <span>Gắn kết bạn bè</span>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 75%; background: linear-gradient(90deg, var(--pink), var(--vivid-pink));"></div>
+                </div>
+                <strong style="color: var(--pink); text-align: right;" data-count="75" data-suffix="%">75%</strong>
+              </div>
+
+              <div class="mood-stat-row cascade-item" style="--ci: 2">
+                <span>Sức khỏe nền tảng</span>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 80%; background: linear-gradient(90deg, #14B8A6, var(--teal));"></div>
+                </div>
+                <strong style="color: #5EEAD4; text-align: right;" data-count="80" data-suffix="%">80%</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Light Liquid Glass Photo Showcase -->
+          <div class="lg-glass lg-sweep lg-tilt photo-card reveal" data-reveal="right" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div
+              class="photo-frame-wrap media-curtain"
+              data-lightbox-src="assets/photo_friends.png"
+              data-lightbox-caption="Kỷ niệm đáng nhớ trước khi bắt đầu hành trình tại Poly School"
+            >
+              <img src="assets/photo_friends.png" alt="Kỷ niệm cùng bạn bè trước khi học tại Poly School" class="main-photo" />
+              <span class="photo-zoom-hint">⤢ Nhấp để phóng to</span>
+            </div>
+
+            <div class="photo-caption-pill">
+              Kỷ niệm đáng nhớ trước khi bắt đầu hành trình tại Poly School
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04: THAY ĐỔI SAU KHI HỌC KNM 101
+         ===================================================================== -->
+    <section id="knm101" class="section section--light-b" data-section data-chapter="part-1" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_b.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 01  •  CHUYỂN BIẾN</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="25">Thay Đổi Sau Khi Học KNM 101</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">04 / 15</span>
+        </div>
+
+        <div class="knm-grid">
+          <!-- BEFORE CARD -->
+          <div class="lg-glass lg-sweep lg-tilt knm-before-card reveal" data-reveal="left" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div class="top-bar-slate"></div>
+            <div class="knm-card-head">
+              <img src="assets/av_yawn_chibi.png" alt="Trước KNM 101" />
+              <span class="lg-pill" style="color: #475569; border-color: rgba(148,163,184,0.45);">TRƯỚC KNM 101</span>
+            </div>
+
+            <h3 style="margin: 0 0 10px; font-size: 1.42rem; font-weight: 800; line-height: 1.25;">
+              Có tự tin nhưng chưa thể hiện nhiều
+            </h3>
+            <p style="margin: 0; font-size: 0.94rem; color: var(--text-muted);">
+              Đã có nền tảng tự tin bên trong nhưng còn ít chủ động bộc lộ trước đám đông.
+            </p>
+
+            <div class="knm-subbox">
+              <div style="display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 700; margin-bottom: 8px;">
+                <span>Mức độ thể hiện bản thân</span>
+                <strong data-count="50" data-suffix="%">50%</strong>
+              </div>
+              <div class="anim-bar-track">
+                <div class="anim-bar-fill" style="--target-w: 50%; background: #64748B;"></div>
+              </div>
+              <div style="margin-top: 8px; font-size: 0.8rem; color: var(--text-subtle);">
+                Thiên về quan sát, ít phát biểu
+              </div>
+            </div>
+          </div>
+
+          <!-- CENTER KNM 101 MORPH BRIDGE -->
+          <div class="knm-bridge reveal" data-reveal="zoom" data-delay="2">
+            <div class="knm-bridge-badge">
+              KNM<br />101
+              <div class="knm-arrow" style="font-size: 1.3rem; margin-top: 4px;">➔</div>
+            </div>
+          </div>
+
+          <!-- AFTER HERO OCEAN CARD -->
+          <div class="lg-glass lg-glass--ocean lg-sweep lg-tilt hud-frame knm-after-card reveal" data-reveal="right" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <span class="hud-brackets" aria-hidden="true"></span>
+            <div>
+              <div class="knm-card-head">
+                <img src="assets/av_fist.png" alt="Sau KNM 101" class="float-med" />
+                <span class="lg-pill lg-pill--dark">SAU KNM 101  •  1 CÂU</span>
+              </div>
+
+              <h3 class="knm-after-title" data-typewriter data-tw-speed="34" data-tw-delay="220">TỰ TIN HƠN NHIỀU</h3>
+              <div class="accent-bars">
+                <span class="accent-bar-cyan"></span>
+                <span class="accent-bar-pink"></span>
+              </div>
+
+              <div class="knm-progress-box">
+                <div style="display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 700; margin-bottom: 8px;">
+                  <span>Thể hiện &amp; giao tiếp</span>
+                  <strong style="color: var(--sky);">50% ➔ 90% (+40%)</strong>
+                </div>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 90%; background: linear-gradient(90deg, var(--cyan), var(--pink));"></div>
+                </div>
+              </div>
+
+              <ul class="knm-bullets">
+                <li class="cascade-item" style="--ci: 0">Chủ động phát biểu, thuyết trình tự nhiên trước lớp</li>
+                <li class="cascade-item" style="--ci: 1">Dám thể hiện cá tính, kết nối và dẫn dắt nhóm tốt hơn</li>
+              </ul>
+            </div>
+
+            <div class="knm-portrait-col">
+              <div class="media-curtain" style="width: 100%; border-radius: 22px;">
+                <img
+                  src="assets/vu_card.png"
+                  alt="Vũ Simp Hoshino — Sinh viên FPT Polytechnic"
+                  class="vu-portrait-card-img"
+                  data-lightbox-src="assets/vu_card.png"
+                  data-lightbox-caption="Dư Lã Lâm Vũ (Vũ Simp Hoshino) — Tự tin tỏa sáng sau KNM 101"
+                />
+              </div>
+              <span class="nickname-badge">VŨ SIMP HOSHINO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05: PHÂN TÍCH MA TRẬN SWOT
+         ===================================================================== -->
+    <section id="swot" class="section section--light" data-section data-chapter="part-1" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_a.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 01  •  NHẬN THỨC BẢN THÂN</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="25">Phân Tích Ma Trận SWOT</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">05 / 15</span>
+        </div>
+
+        <div class="swot-wrapper">
+          <div class="swot-center-medallion" aria-hidden="true">SWOT</div>
+
+          <div class="swot-grid">
+            <!-- S — Strengths -->
+            <article class="lg-glass lg-sweep lg-tilt swot-card reveal" data-reveal="left" data-delay="1">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="swot-stripe swot-stripe--left" style="background: var(--ocean);"></span>
+              <div class="swot-head">
+                <div class="swot-head-left">
+                  <img src="assets/av_grin.png" alt="Điểm mạnh" />
+                  <h3 class="swot-title" style="color: var(--ocean);">Strengths — Điểm Mạnh</h3>
+                </div>
+                <span class="lg-pill">+3 LỢI THẾ</span>
+              </div>
+              <ul class="swot-list">
+                <li class="is-hero-point cascade-item" style="--ci: 0"><span class="swot-dot" style="background: var(--ocean);"></span>Làm chủ dòng tiền &amp; kiếm tiền</li>
+                <li class="cascade-item" style="--ci: 1"><span class="swot-dot" style="background: var(--ocean);"></span>Hướng ngoại</li>
+                <li class="cascade-item" style="--ci: 2"><span class="swot-dot" style="background: var(--ocean);"></span>Hay mò mẫm (tự học nhanh)</li>
+              </ul>
+            </article>
+
+            <!-- W — Weaknesses -->
+            <article class="lg-glass lg-sweep lg-tilt swot-card swot-card--right-bar reveal" data-reveal="right" data-delay="2">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="swot-stripe swot-stripe--right" style="background: #64748B;"></span>
+              <div class="swot-head">
+                <div class="swot-head-left">
+                  <img src="assets/av_lazy.png" alt="Điểm yếu" />
+                  <h3 class="swot-title" style="color: var(--text-muted);">Weaknesses — Điểm Yếu</h3>
+                </div>
+                <span class="lg-pill lg-pill--pink">! ƯU TIÊN SỬA</span>
+              </div>
+              <ul class="swot-list">
+                <li class="cascade-item" style="--ci: 0"><span class="swot-dot" style="background: #64748B;"></span>Lười</li>
+                <li class="cascade-item" style="--ci: 1"><span class="swot-dot" style="background: #64748B;"></span>Lười</li>
+                <li class="cascade-item" style="--ci: 2"><span class="swot-dot" style="background: #64748B;"></span>Lười</li>
+              </ul>
+              <div style="margin-top: 16px;">
+                <span class="lg-pill lg-pill--pink">Trọng tâm: Xây kỷ luật học mỗi ngày</span>
+              </div>
+            </article>
+
+            <!-- O — Opportunities -->
+            <article class="lg-glass lg-sweep lg-tilt swot-card reveal" data-reveal="left" data-delay="3">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="swot-stripe swot-stripe--left" style="background: var(--teal);"></span>
+              <div class="swot-head">
+                <div class="swot-head-left">
+                  <img src="assets/av_wink.png" alt="Cơ hội" />
+                  <h3 class="swot-title" style="color: var(--teal);">Opportunities — Cơ Hội</h3>
+                </div>
+                <span class="lg-pill lg-pill--teal">+3 TIỀM NĂNG</span>
+              </div>
+              <ul class="swot-list">
+                <li class="cascade-item" style="--ci: 0"><span class="swot-dot" style="background: var(--teal);"></span>Tiếp cận công nghệ và AI</li>
+                <li class="cascade-item" style="--ci: 1"><span class="swot-dot" style="background: var(--teal);"></span>Học hỏi kinh nghiệm thực tế</li>
+                <li class="cascade-item" style="--ci: 2"><span class="swot-dot" style="background: var(--teal);"></span>Làm chủ kinh doanh</li>
+              </ul>
+            </article>
+
+            <!-- T — Threats -->
+            <article class="lg-glass lg-sweep lg-tilt swot-card swot-card--right-bar reveal" data-reveal="right" data-delay="4">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="swot-stripe swot-stripe--right" style="background: var(--vivid-pink);"></span>
+              <div class="swot-head">
+                <div class="swot-head-left">
+                  <img src="assets/av_fluster.png" alt="Nguy cơ" />
+                  <h3 class="swot-title" style="color: var(--vivid-pink);">Threats — Nguy Cơ</h3>
+                </div>
+                <span class="lg-pill lg-pill--pink">! 3 RỦI RO</span>
+              </div>
+              <ul class="swot-list">
+                <li class="cascade-item" style="--ci: 0"><span class="swot-dot" style="background: var(--vivid-pink);"></span>Bị phân tâm bởi thiết bị điện tử</li>
+                <li class="cascade-item" style="--ci: 1"><span class="swot-dot" style="background: var(--vivid-pink);"></span>Lỡ lời</li>
+                <li class="cascade-item" style="--ci: 2"><span class="swot-dot" style="background: var(--vivid-pink);"></span>Áp lực thời gian</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06: BÁNH XE CUỘC ĐỜI HIỆN TẠI (Sticky Scroll Zoom Spotlight Tour)
+         ===================================================================== -->
+    <section id="wheel-of-life" class="section section--light-b section--sticky-tour" data-section data-chapter="part-1" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_b.jpg');"></div>
+
+      <div id="wheel-scroll-runway" class="wheel-scroll-runway container">
+        <div class="wheel-sticky-stage">
+          <div class="section-header reveal" data-reveal="up">
+            <div>
+              <span class="lg-pill">ABYDOS  //  PHẦN 01  •  SOI TỪNG LĨNH VỰC</span>
+              <h2 class="section-title" data-typewriter data-tw-speed="24">Bánh Xe Cuộc Đời Hiện Tại</h2>
+              <div class="accent-bars">
+                <span class="accent-bar-cyan"></span>
+                <span class="accent-bar-pink"></span>
+              </div>
+            </div>
+            <span class="section-index-pill">06 / 15</span>
+          </div>
+
+          <div class="wheel-layout">
+            <div id="wheel-stage-panel" class="wheel-stage reveal" data-reveal="zoom" data-delay="1">
+              <div class="wheel-svg-wrap">
+                <svg id="wheel-svg" viewBox="-40 0 720 640" role="img" aria-label="Biểu đồ Bánh Xe Cuộc Đời 8 lĩnh vực"></svg>
+              </div>
+
+              <div class="wheel-controls-row">
+                <div class="wheel-tour-nav" aria-label="Chọn mảnh bánh xe">
+                  <button type="button" id="wheel-prev-btn" class="wheel-nav-btn" title="Mảnh trước">← Trước</button>
+                  <div id="wheel-step-pills" class="wheel-tour-nav"></div>
+                  <button type="button" id="wheel-next-btn" class="wheel-nav-btn" title="Mảnh tiếp theo">Tiếp →</button>
+                </div>
+                <button type="button" id="wheel-replay-btn" class="wheel-replay-btn" title="Phát lại từng bước dựng Bánh xe cuộc đời">
+                  ↻ Dựng lại
+                </button>
+              </div>
+
+              <div class="lg-pill" style="font-size: 0.74rem; padding: 5px 14px;">
+                Mục tiêu cân bằng tất cả lĩnh vực: ≥ 75%
+              </div>
+            </div>
+
+            <!-- Right Spotlight Explanation + Compact KPI Dashboard Card -->
+            <div id="wheel-kpi-card" class="lg-glass lg-sweep lg-tilt hud-frame kpi-dashboard-card reveal" data-reveal="right" data-delay="2">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="hud-brackets" aria-hidden="true"></span>
+
+              <div id="wheel-spotlight-card" class="wheel-spotlight-card"></div>
+
+              <div class="kpi-3-tiles">
+                <div class="kpi-mini-tile">
+                  <div class="kpi-mini-lbl">ĐIỂM TRUNG BÌNH</div>
+                  <div class="kpi-mini-val" style="color: var(--ocean);" data-count="62.5" data-decimals="1" data-suffix="%">62.5%</div>
+                  <div class="kpi-mini-sub">500 / 800 điểm</div>
+                </div>
+
+                <div class="kpi-mini-tile" style="border-color: rgba(13,148,136,0.3);">
+                  <div class="kpi-mini-lbl">ĐẠT MỨC TỐT (≥70%)</div>
+                  <div class="kpi-mini-val" style="color: var(--teal);" data-count="4" data-suffix=" / 8">4 / 8</div>
+                  <div class="kpi-mini-sub">Cao nhất: Tiền bạc 85%</div>
+                </div>
+
+                <div class="kpi-mini-tile" style="border-color: rgba(236,72,153,0.35);">
+                  <div class="kpi-mini-lbl">CẦN ƯU TIÊN (&lt;50%)</div>
+                  <div class="kpi-mini-val" style="color: var(--vivid-pink);" data-count="2" data-suffix=" / 8">2 / 8</div>
+                  <div class="kpi-mini-sub">Thấp nhất: Triết lý 35%</div>
+                </div>
+              </div>
+
+              <div id="wheel-bars-list" class="wheel-bars-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07: PART 2 DIVIDER — MỤC TIÊU HỌC TẬP
+         ===================================================================== -->
+    <section id="part-2" class="section section--divider section--dark" data-section data-chapter="part-2" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.14" style="background-image: url('assets/bg_div2.jpg');"></div>
+      <div class="section-scrim-dark"></div>
+      <img src="assets/hoshino_halo.png" alt="" class="divider-halo float-slow" data-scroll-spin aria-hidden="true" />
+
+      <div class="container">
+        <div class="divider-wrap">
+          <div class="divider-watermark" aria-hidden="true">02</div>
+
+          <div class="divider-badge-row reveal" data-reveal="left">
+            <img src="assets/av_star.png" alt="Takanashi Hoshino" class="divider-avatar float-med" />
+            <span class="lg-pill lg-pill--dark"><span data-typewriter data-tw-speed="22">ABYDOS  //  PHẦN 02</span></span>
+            <span class="lg-pill lg-pill--dark" style="border-color: rgba(56,189,248,0.6);">02 / 03 PHẦN</span>
+          </div>
+
+          <h2 class="divider-title reveal" data-reveal="up" data-delay="1" data-typewriter data-tw-speed="30" data-tw-delay="120">MỤC TIÊU HỌC TẬP</h2>
+
+          <div class="accent-bars reveal" data-reveal="left" data-delay="2">
+            <span class="accent-bar-cyan"></span>
+            <span class="accent-bar-pink"></span>
+          </div>
+
+          <div class="divider-chips reveal" data-reveal="up" data-delay="3">
+            <a href="#goals-y12" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 0">Năm 1 &amp; 2 Poly School</a>
+            <a href="#goals-y3" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 1">Năm 3 Cao Đẳng</a>
+            <a href="#vision-5y" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 2">Tầm nhìn +5 Năm</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-sep" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path fill="rgba(56,189,248,0.22)" d="M0,44 C260,12 520,66 780,38 C1040,12 1260,58 1440,36 L1440,72 L0,72 Z"></path>
+          <path fill="rgba(20,184,166,0.16)" d="M0,56 C340,26 700,70 1060,44 C1240,30 1360,52 1440,46 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08: MỤC TIÊU HỌC TẬP NĂM 1 & NĂM 2 (POLY SCHOOL)
+         ===================================================================== -->
+    <section id="goals-y12" class="section section--light" data-section data-chapter="part-2" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_a.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 02  •  POLY SCHOOL</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="22">Mục Tiêu Học Tập Năm 1 &amp; Năm 2 (Poly School)</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">08 / 15</span>
+        </div>
+
+        <div class="poly-3-wrap">
+          <div class="poly-track-connector reveal" data-reveal="track" aria-hidden="true"></div>
+
+          <div class="grid-3-equal">
+            <!-- Card 01 -->
+            <article class="lg-glass lg-sweep lg-tilt poly-card reveal" data-reveal="up" data-delay="1">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <div class="poly-top-gradient"></div>
+              <div class="poly-head-icons">
+                <span class="ico-circle-box" style="background: var(--pale-cyan);">
+                  <img src="assets/ico_trophy.png" alt="" />
+                </span>
+                <img src="assets/av_uniform.png" alt="Hoshino Uniform" class="poly-avatar float-med" />
+              </div>
+              <div>
+                <span class="lg-pill">01  •  HỌC KÌ NÀY</span>
+              </div>
+              <h3 class="poly-goal-title">Đạt điểm tối đa</h3>
+              <div class="kpi-callout-bar" style="background: var(--pale-cyan); color: var(--ocean);">
+                Toán ≥ 7.0 điểm  •  GPA ≥ 8.5
+              </div>
+              <div class="action-bullets-label" style="color: var(--ocean);">CÁCH THỰC HIỆN:</div>
+              <ul class="clean-bullets">
+                <li class="cascade-item" style="--ci: 0">Không để bài tập sang ngày hôm sau</li>
+                <li class="cascade-item" style="--ci: 1">Đi học đủ ≥ 95%, ghi chép trọng tâm</li>
+                <li class="cascade-item" style="--ci: 2">Cân đối rõ giờ học &amp; giờ kiếm tiền</li>
+              </ul>
+              <div class="poly-footer-prog">
+                <div class="poly-prog-lbl">Tiến độ lộ trình  •  33%</div>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 33%; background: linear-gradient(90deg, var(--cyan), var(--ocean));"></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 02 -->
+            <article class="lg-glass lg-sweep lg-tilt poly-card reveal" data-reveal="up" data-delay="2">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <div class="poly-top-gradient"></div>
+              <div class="poly-head-icons">
+                <span class="ico-circle-box" style="background: var(--pale-pink);">
+                  <img src="assets/ico_book.png" alt="" />
+                </span>
+                <img src="assets/av_headpat.png" alt="Hoshino Headpat" class="poly-avatar float-slow" />
+              </div>
+              <div>
+                <span class="lg-pill lg-pill--pink">02  •  NĂM NHẤT</span>
+              </div>
+              <h3 class="poly-goal-title">Hiểu nhiều nhất</h3>
+              <div class="kpi-callout-bar" style="background: var(--pale-pink); color: var(--vivid-pink);">
+                Toán ≥ 7.5+  •  100% môn nền tảng
+              </div>
+              <div class="action-bullets-label" style="color: var(--vivid-pink);">CÁCH THỰC HIỆN:</div>
+              <ul class="clean-bullets">
+                <li class="cascade-item" style="--ci: 0">Tự ôn &amp; làm bài tập 1.5–2h mỗi ngày</li>
+                <li class="cascade-item" style="--ci: 1">Chủ động hỏi thầy &amp; học nhóm khi vướng</li>
+                <li class="cascade-item" style="--ci: 2">Tập ghi chép chi tiêu &amp; dòng tiền cá nhân</li>
+              </ul>
+              <div class="poly-footer-prog">
+                <div class="poly-prog-lbl">Tiến độ lộ trình  •  66%</div>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 66%; background: linear-gradient(90deg, var(--cyan), var(--vivid-pink));"></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 03 -->
+            <article class="lg-glass lg-sweep lg-tilt poly-card reveal" data-reveal="up" data-delay="3">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <div class="poly-top-gradient"></div>
+              <div class="poly-head-icons">
+                <span class="ico-circle-box" style="background: var(--pale-teal);">
+                  <img src="assets/ico_layers.png" alt="" />
+                </span>
+                <img src="assets/av_star.png" alt="Hoshino Star" class="poly-avatar float-med" />
+              </div>
+              <div>
+                <span class="lg-pill lg-pill--teal">03  •  NĂM HAI</span>
+              </div>
+              <h3 class="poly-goal-title">Tiếp thu nhiều nhất</h3>
+              <div class="kpi-callout-bar" style="background: var(--pale-teal); color: var(--teal);">
+                GPA ≥ 8.0  •  ≥ 2 dự án thực tế
+              </div>
+              <div class="action-bullets-label" style="color: var(--teal);">CÁCH THỰC HIỆN:</div>
+              <ul class="clean-bullets">
+                <li class="cascade-item" style="--ci: 0">Ứng dụng công nghệ &amp; AI tăng tốc học tập</li>
+                <li class="cascade-item" style="--ci: 1">Nâng cao kỹ năng thuyết trình &amp; làm nhóm</li>
+                <li class="cascade-item" style="--ci: 2">Mở rộng nguồn thu &amp; tích lũy vốn sớm</li>
+              </ul>
+              <div class="poly-footer-prog">
+                <div class="poly-prog-lbl">Tiến độ lộ trình  •  100%</div>
+                <div class="anim-bar-track">
+                  <div class="anim-bar-fill" style="--target-w: 100%; background: linear-gradient(90deg, var(--cyan), var(--teal));"></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09: MỤC TIÊU NĂM 3 (CAO ĐẲNG)
+         ===================================================================== -->
+    <section id="goals-y3" class="section section--light-b" data-section data-chapter="part-2" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_b.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 02  •  CAO ĐẲNG</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="24">Mục Tiêu Học Tập Năm Thứ 3 (Cao Đẳng)</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">09 / 15</span>
+        </div>
+
+        <div class="yr3-grid-layout">
+          <div class="lg-glass lg-glass--ocean lg-sweep lg-tilt yr3-left-card reveal" data-reveal="left" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div>
+              <span class="lg-pill lg-pill--dark">GIAI ĐOẠN NĂM THỨ 3</span>
+              <div style="margin-top: 24px;">
+                <span class="ico-circle-box" style="background: rgba(255,255,255,0.16); width: 76px; height: 76px;">
+                  <img src="assets/ico_grad_white.png" alt="" />
+                </span>
+              </div>
+              <h3 style="margin: 22px 0 0; font-size: clamp(1.75rem, 2.8vw, 2.3rem); font-weight: 800; line-height: 1.18;">
+                Mục Tiêu 1 Năm<br />Tại Cao Đẳng
+              </h3>
+            </div>
+
+            <div class="yr3-timeline">
+              <div class="yr3-step cascade-item" style="--ci: 0">
+                <span class="yr3-dot"></span>
+                <span>Năm 1</span>
+              </div>
+              <div class="yr3-step cascade-item" style="--ci: 2">
+                <span class="yr3-dot"></span>
+                <span>Năm 2</span>
+              </div>
+              <div class="yr3-step is-active cascade-item" style="--ci: 4">
+                <span class="yr3-dot"></span>
+                <span style="color: var(--pale-pink);">Năm 3</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg-glass lg-sweep lg-tilt yr3-right-card reveal" data-reveal="right" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div class="poly-top-gradient"></div>
+
+            <div class="yr3-top-flex">
+              <div>
+                <div style="font-size: 0.8rem; font-weight: 800; color: var(--ocean); letter-spacing: 0.06em;">
+                  MỤC TIÊU TRỌNG TÂM NĂM 3
+                </div>
+                <div class="yr3-main-quote" data-typewriter data-tw-speed="26" data-tw-delay="180">Học hỏi được nhiều nhất có thể</div>
+                <span class="lg-pill">Poly School (2 năm) ➔ Cao Đẳng (Năm 3) ➔ Tốt nghiệp</span>
+              </div>
+              <div class="media-curtain" style="width: 100%; border-radius: 20px;">
+                <img
+                  src="assets/card_coffee.png"
+                  alt="Takanashi Hoshino Cafe"
+                  class="yr3-coffee-img"
+                  data-lightbox-src="assets/card_coffee.png"
+                  data-lightbox-caption="Takanashi Hoshino — Năm 3: Học hỏi tối đa"
+                />
+              </div>
+            </div>
+
+            <div class="yr3-subgrid-2x2">
+              <div class="yr3-pillar-tile cascade-item" style="--ci: 0">
+                <div><span class="lg-pill">HỌC THUẬT</span></div>
+                <p>Tốt nghiệp đúng hạn GPA ≥ 8.0, đồ án đạt loại Giỏi</p>
+              </div>
+              <div class="yr3-pillar-tile cascade-item" style="--ci: 1">
+                <div><span class="lg-pill lg-pill--pink">THỰC CHIẾN</span></div>
+                <p>Thực tập doanh nghiệp ≥ 3 tháng, ≥ 3 dự án portfolio</p>
+              </div>
+              <div class="yr3-pillar-tile cascade-item" style="--ci: 2">
+                <div><span class="lg-pill lg-pill--gold">DÒNG TIỀN</span></div>
+                <p>Tối ưu thu nhập, trích tiết kiệm ≥ 25% tạo quỹ khởi nghiệp</p>
+              </div>
+              <div class="yr3-pillar-tile cascade-item" style="--ci: 3">
+                <div><span class="lg-pill lg-pill--teal">THỰC HIỆN</span></div>
+                <p>Học trực tiếp từ mentor &amp; đàn anh, tổng kết mỗi tuần</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10: MỤC TIÊU SAU 5 NĂM RA TRƯỜNG (Horizon Midnight)
+         ===================================================================== -->
+    <section id="vision-5y" class="section section--dark" data-section data-chapter="part-2" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.15" style="background-image: url('assets/bg_horizon.jpg');"></div>
+      <div class="section-scrim-center"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill lg-pill--dark">ABYDOS  //  PHẦN 02  •  TẦM NHÌN +5 NĂM</span>
+            <h2 class="section-title" style="color: #FFFFFF;" data-typewriter data-tw-speed="24">Mục Tiêu Sau 5 Năm Ra Trường</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill" style="background: rgba(255,255,255,0.14); color: var(--pale-cyan); border-color: rgba(56,189,248,0.45);">10 / 15</span>
+        </div>
+
+        <div id="vision-hero-panel" class="lg-glass lg-glass--dark lg-sweep lg-tilt hud-frame vision-hero-card reveal" data-reveal="zoom" data-delay="1">
+          <span class="sweep-beam" aria-hidden="true"></span>
+          <span class="hud-brackets" aria-hidden="true"></span>
+          <div>
+            <div class="vision-halo-icon">
+              <img src="assets/hoshino_halo.png" alt="" class="halo-ring halo-spin" aria-hidden="true" />
+              <span class="vision-icon-core">
+                <img src="assets/ico_building_cyan.png" alt="" />
+              </span>
+            </div>
+            <div style="font-size: 0.84rem; font-weight: 800; color: var(--pink); letter-spacing: 0.08em;">
+              MỤC TIÊU DÀI HẠN
+            </div>
+            <h3 class="vision-big-title">
+              <span data-typewriter data-tw-speed="32" data-tw-delay="140">LÀM CHỦ</span><br />
+              <span data-typewriter data-tw-speed="30" data-tw-delay="380">DOANH NGHIỆP</span>
+            </h3>
+          </div>
+
+          <div class="media-curtain" style="width: 100%; border-radius: 22px;">
+            <img
+              src="assets/card_vision.png"
+              alt="Hoshino Pháo Hoa — Tầm nhìn +5 Năm"
+              class="vision-artwork"
+              data-lightbox-src="assets/card_vision.png"
+              data-lightbox-caption="Tầm nhìn sau 5 năm ra trường: Làm chủ doanh nghiệp & tự chủ tài chính"
+            />
+          </div>
+        </div>
+
+        <div class="grid-3-equal">
+          <div class="lg-glass lg-glass--dark lg-sweep lg-tilt vision-stage-card reveal" data-reveal="up" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div><span class="lg-pill" style="background: var(--cyan); color: var(--navy); border: none;">NĂM 1–2  •  TÍCH LŨY</span></div>
+            <p>Tích lũy kinh nghiệm thực chiến &amp; nắm 100% quy trình vận hành</p>
+          </div>
+
+          <div class="lg-glass lg-glass--dark lg-sweep lg-tilt vision-stage-card reveal" data-reveal="up" data-delay="3">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div><span class="lg-pill" style="background: var(--pink); color: var(--navy); border: none;">NĂM 3–4  •  THỬ NGHIỆM</span></div>
+            <p>Thử nghiệm mô hình kinh doanh riêng &amp; tối ưu dòng tiền</p>
+          </div>
+
+          <div class="lg-glass lg-glass--dark lg-sweep lg-tilt vision-stage-card reveal" data-reveal="up" data-delay="4">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div><span class="lg-pill" style="background: var(--gold); color: var(--navy); border: none;">NĂM 5  •  LÀM CHỦ</span></div>
+            <p>Chính thức làm chủ doanh nghiệp, tự chủ tài chính &amp; đội ngũ</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-sep" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path fill="rgba(56,189,248,0.20)" d="M0,40 C300,66 600,14 900,42 C1140,64 1320,24 1440,38 L1440,72 L0,72 Z"></path>
+          <path fill="rgba(245,158,11,0.14)" d="M0,56 C380,28 760,68 1120,42 C1260,30 1370,50 1440,48 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 11: PART 3 DIVIDER — KẾ HOẠCH HÀNH ĐỘNG & KỶ LUẬT
+         ===================================================================== -->
+    <section id="part-3" class="section section--divider section--dark" data-section data-chapter="part-3" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.14" style="background-image: url('assets/bg_div3.jpg');"></div>
+      <div class="section-scrim-dark"></div>
+      <img src="assets/hoshino_halo.png" alt="" class="divider-halo float-slow" data-scroll-spin aria-hidden="true" />
+
+      <div class="container">
+        <div class="divider-wrap">
+          <div class="divider-watermark" aria-hidden="true">03</div>
+
+          <div class="divider-badge-row reveal" data-reveal="left">
+            <img src="assets/av_fist.png" alt="Takanashi Hoshino" class="divider-avatar float-med" />
+            <span class="lg-pill lg-pill--dark"><span data-typewriter data-tw-speed="22">ABYDOS  //  PHẦN 03</span></span>
+            <span class="lg-pill lg-pill--dark" style="border-color: rgba(56,189,248,0.6);">03 / 03 PHẦN</span>
+          </div>
+
+          <h2 class="divider-title reveal" data-reveal="up" data-delay="1">
+            <span data-typewriter data-tw-speed="28" data-tw-delay="100">KẾ HOẠCH HÀNH ĐỘNG</span><br />
+            <span data-typewriter data-tw-speed="28" data-tw-delay="620">&amp; KỶ LUẬT</span>
+          </h2>
+
+          <div class="accent-bars reveal" data-reveal="left" data-delay="2">
+            <span class="accent-bar-cyan"></span>
+            <span class="accent-bar-pink"></span>
+          </div>
+
+          <div class="divider-chips reveal" data-reveal="up" data-delay="3">
+            <a href="#action-plan" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 0">Kế hoạch hoạt động</a>
+            <a href="#discipline" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 1">Kỷ luật bản thân</a>
+            <a href="#motivation" class="lg-glass lg-glass--dark divider-chip cascade-item" style="--ci: 2">Động lực học tập</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-sep" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path fill="rgba(56,189,248,0.22)" d="M0,42 C240,12 480,68 740,38 C980,14 1220,60 1440,36 L1440,72 L0,72 Z"></path>
+          <path fill="rgba(244,114,182,0.16)" d="M0,56 C340,26 700,68 1060,44 C1240,30 1360,52 1440,46 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 12: KẾ HOẠCH HOẠT ĐỘNG (NGÀY / TUẦN / THÁNG)
+         ===================================================================== -->
+    <section id="action-plan" class="section section--light" data-section data-chapter="part-3" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_a.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 03  •  THỰC THI</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="25">Kế Hoạch Hoạt Động</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">12 / 15</span>
+        </div>
+
+        <div class="action-grid">
+          <div class="lg-glass lg-glass--ocean lg-sweep lg-tilt action-sidebar reveal" data-reveal="left" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div>
+              <div class="action-sidebar-icons">
+                <img src="assets/av_potato.png" alt="Hoshino Chibi" class="av-lg float-med" />
+                <span class="ico-circle-box" style="background: rgba(255,255,255,0.16); width: 64px; height: 64px;">
+                  <img src="assets/ico_checklist_white.png" alt="" />
+                </span>
+              </div>
+
+              <h3 style="margin: 24px 0 12px; font-size: 2rem; font-weight: 800; line-height: 1.15;">
+                KẾ HOẠCH<br />HOẠT ĐỘNG
+              </h3>
+
+              <div class="accent-bars" style="margin-bottom: 16px;">
+                <span class="accent-bar-cyan"></span>
+                <span class="accent-bar-pink"></span>
+              </div>
+
+              <p style="margin: 0; color: var(--pale-cyan); font-size: 0.98rem;" data-typewriter data-tw-speed="22" data-tw-delay="220">
+                Kỷ luật mỗi ngày tạo nên kết quả dài hạn.
+              </p>
+            </div>
+
+            <div class="lg-pill lg-pill--dark" style="justify-content: center;">
+              Ngày   ➔   Tuần   ➔   Tháng
+            </div>
+          </div>
+
+          <div class="action-list reveal" data-reveal="track">
+            <!-- NGÀY -->
+            <div class="lg-glass lg-sweep lg-tilt action-row-card reveal" data-reveal="right" data-delay="1">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="action-row-accent" style="background: var(--cyan);"></span>
+              <span class="ico-circle-box" style="background: var(--pale-cyan); width: 72px; height: 72px; flex-shrink: 0;">
+                <img src="assets/ico_sun.png" alt="" />
+              </span>
+              <div>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                  <span class="lg-pill" style="background: var(--cyan); color: #fff; border: none;">NGÀY</span>
+                  <span class="lg-pill">Học 2h/ngày  •  Ngủ &lt; 23h</span>
+                </div>
+                <h4 class="action-row-title">Dành nhiều thời gian cho bản thân hơn</h4>
+                <p class="action-row-desc">
+                  Không để bài tập sang ngày hôm sau (học 2h/ngày)  •  Dành ≥ 1h rèn sức khỏe, ghi thu chi &amp; ngủ trước 23h00
+                </p>
+              </div>
+            </div>
+
+            <!-- TUẦN -->
+            <div class="lg-glass lg-sweep lg-tilt action-row-card reveal" data-reveal="right" data-delay="2">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="action-row-accent" style="background: var(--vivid-pink);"></span>
+              <span class="ico-circle-box" style="background: var(--pale-pink); width: 72px; height: 72px; flex-shrink: 0;">
+                <img src="assets/ico_checklist.png" alt="" />
+              </span>
+              <div>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                  <span class="lg-pill" style="background: var(--vivid-pink); color: #fff; border: none;">TUẦN</span>
+                  <span class="lg-pill lg-pill--pink">Đạt ≥ 85% KPI tuần</span>
+                </div>
+                <h4 class="action-row-title">Hoàn thành nhiều mục tiêu hơn</h4>
+                <p class="action-row-desc">
+                  Hoàn thành ≥ 85% mục tiêu tuần  •  Chủ nhật tổng kết 30 phút: ôn Toán/chuyên ngành &amp; rà soát dòng tiền
+                </p>
+              </div>
+            </div>
+
+            <!-- THÁNG -->
+            <div class="lg-glass lg-sweep lg-tilt action-row-card reveal" data-reveal="right" data-delay="3">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="action-row-accent" style="background: var(--indigo);"></span>
+              <span class="ico-circle-box" style="background: var(--pale-indigo); width: 72px; height: 72px; flex-shrink: 0;">
+                <img src="assets/ico_trend.png" alt="" />
+              </span>
+              <div>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                  <span class="lg-pill" style="background: var(--indigo); color: #fff; border: none;">THÁNG</span>
+                  <span class="lg-pill" style="color: var(--indigo);">Tăng +10–15%  •  Tiết kiệm ≥ 20%</span>
+                </div>
+                <h4 class="action-row-title">Tăng trưởng doanh thu</h4>
+                <p class="action-row-desc">
+                  Tăng trưởng thu nhập +10–15%/tháng  •  Trích tiết kiệm ≥ 20% thu nhập &amp; tái đầu tư vốn kinh doanh
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 13: KỶ LUẬT BẢN THÂN (Interactive Habit Transformation Board)
+         ===================================================================== -->
+    <section id="discipline" class="section section--light-b" data-section data-chapter="part-3" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_b.jpg');"></div>
+
+      <div class="container">
+        <div class="section-header reveal" data-reveal="up" style="margin-bottom: 18px;">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 03  •  RÈN LUYỆN</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="25">Kỷ Luật Bản Thân</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+          <span class="section-index-pill">13 / 15</span>
+        </div>
+
+        <div class="habit-toolbar reveal" data-reveal="up" data-delay="1">
+          <span id="habit-commit-count" class="lg-pill lg-pill--teal">0 / 9 thói quen đã đánh dấu cam kết</span>
+          <span style="font-size: 0.84rem; color: var(--text-subtle); font-weight: 600;">
+            Nhấp vào từng thói quen để đánh dấu theo dõi
+          </span>
+        </div>
+
+        <div class="habit-board">
+          <!-- Column 1: Existing Habits -->
+          <div class="lg-glass lg-sweep habit-col reveal" data-reveal="up" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div class="habit-col-head" style="background: linear-gradient(135deg, var(--ocean), var(--cyan));">
+              <img src="assets/av_hug.png" alt="Thói quen đang có" />
+              <div>
+                <h3>Thói quen đang có</h3>
+                <p>Duy trì &amp; phát huy</p>
+              </div>
+            </div>
+
+            <div class="habit-items">
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 0">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--ocean);"></span>
+                    Hay kiếm tiền &amp; làm chủ dòng tiền
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Ghi chép thu chi, kiểm soát dòng tiền &amp; tích lũy vốn</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 1">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--ocean);"></span>
+                    Hay mò mẫm
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Tận dụng tìm hiểu công nghệ &amp; AI mỗi ngày</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 2">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--ocean);"></span>
+                    Hay giao lưu
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Mở rộng quan hệ học tập, hợp tác &amp; kinh doanh</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Column 2: Bad Habits -->
+          <div class="lg-glass lg-sweep habit-col reveal" data-reveal="up" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div class="habit-col-head" style="background: linear-gradient(135deg, #475569, #64748B);">
+              <img src="assets/av_yawn_sleep.png" alt="Thói quen xấu" />
+              <div>
+                <h3>Thói quen xấu</h3>
+                <p>Cần loại bỏ</p>
+              </div>
+            </div>
+
+            <div class="habit-items">
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 0">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: #64748B;"></span>
+                    Thức khuya
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Tắt điện thoại &amp; máy tính trước 22h45</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 1">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: #64748B;"></span>
+                    Lười
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Quy tắc 5 phút: không để bài tập sang hôm sau</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 2">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: #64748B;"></span>
+                    Hay phá
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Chuyển sự hiếu kỳ sang thực hành đúng định hướng</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Connecting Arrows Column -->
+          <div class="habit-arrows-col reveal" data-reveal="zoom" data-delay="3" aria-hidden="true">
+            <span class="habit-arrow-badge cascade-item" style="--ci: 0">➔</span>
+            <span class="habit-arrow-badge cascade-item" style="--ci: 1">➔</span>
+            <span class="habit-arrow-badge cascade-item" style="--ci: 2">➔</span>
+          </div>
+
+          <!-- Column 3: New Habits -->
+          <div class="lg-glass lg-sweep habit-col reveal" data-reveal="up" data-delay="4">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div class="habit-col-head" style="background: linear-gradient(135deg, var(--teal), #14B8A6);">
+              <img src="assets/av_rest.png" alt="Thói quen mới" />
+              <div>
+                <h3>Thói quen mới</h3>
+                <p>Cần xây dựng thêm</p>
+              </div>
+            </div>
+
+            <div class="habit-items">
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 0">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--teal);"></span>
+                    Ngủ sớm
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Đi ngủ trước 23h00, ngủ đủ 7–8 tiếng/đêm</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 1">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--teal);"></span>
+                    Dành nhiều thời gian cho bản thân
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">≥ 60 phút/ngày rèn sức khỏe &amp; thư giãn</p>
+              </button>
+
+              <button type="button" class="habit-item-tile cascade-item" style="--ci: 2">
+                <div class="habit-item-top">
+                  <span class="habit-item-name">
+                    <span class="swot-dot" style="background: var(--teal);"></span>
+                    Chăm hơn
+                  </span>
+                  <span class="habit-check-indicator">✓</span>
+                </div>
+                <p class="habit-item-rule">Hoàn thành 100% bài tập &amp; KPI ngay trong ngày</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 14: ĐỘNG LỰC HỌC TẬP
+         ===================================================================== -->
+    <section id="motivation" class="section section--light" data-section data-chapter="part-3" data-surface="light">
+      <div class="section-bg-media section-bg-media--soft" style="background-image: url('assets/bg_light_a.jpg');"></div>
+
+      <div class="container">
+        <div class="motive-header-row reveal" data-reveal="up">
+          <div>
+            <span class="lg-pill">ABYDOS  //  PHẦN 03  •  ĐỘNG LỰC</span>
+            <h2 class="section-title" data-typewriter data-tw-speed="25">Động Lực Học Tập</h2>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <span class="lg-glass motive-fpt-pill">
+              <img src="assets/logo_fpt.png" alt="FPT PolySchool" />
+            </span>
+            <span class="section-index-pill">14 / 15</span>
+          </div>
+        </div>
+
+        <div class="motive-grid">
+          <div class="lg-glass lg-sweep lg-tilt motive-left reveal" data-reveal="left" data-delay="1">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <div>
+              <span class="ico-circle-box" style="background: var(--pale-cyan); width: 78px; height: 78px;">
+                <img src="assets/ico_target.png" alt="" />
+              </span>
+            </div>
+            <h3>ĐỘNG LỰC<br />HỌC TẬP</h3>
+            <div class="accent-bars">
+              <span class="accent-bar-cyan"></span>
+              <span class="accent-bar-pink"></span>
+            </div>
+            <p style="margin: 0; font-size: 1.02rem; color: var(--text-muted); line-height: 1.65;">
+              Kim chỉ nam giữ vững tinh thần nỗ lực mỗi ngày trong suốt 3 năm học tập.
+            </p>
+          </div>
+
+          <div class="lg-glass lg-glass--ocean lg-sweep lg-tilt hud-frame motive-right reveal" data-reveal="right" data-delay="2">
+            <span class="sweep-beam" aria-hidden="true"></span>
+            <span class="hud-brackets" aria-hidden="true"></span>
+            <div>
+              <div>
+                <span class="ico-circle-box" style="background: rgba(255,255,255,0.16); width: 68px; height: 68px;">
+                  <img src="assets/ico_sparkle_pink.png" alt="" />
+                </span>
+              </div>
+
+              <div style="margin-top: 18px; font-size: 0.8rem; font-weight: 800; color: var(--pale-pink); letter-spacing: 0.06em;">
+                NGUỒN CẢM HỨNG CỐT LÕI
+              </div>
+              <h3 class="motive-big-title">
+                <span data-typewriter data-tw-speed="32" data-tw-delay="140">Tiến Triển</span><br />
+                <span data-typewriter data-tw-speed="32" data-tw-delay="440">Tương Lai</span>
+              </h3>
+              <div class="accent-bars" style="margin-bottom: 16px;">
+                <span class="accent-bar-cyan"></span>
+                <span class="accent-bar-pink"></span>
+              </div>
+              <p style="margin: 0 0 18px; color: var(--pale-cyan); font-size: 1.02rem;">
+                Từng bước phát triển bản thân hôm nay để mở ra tương lai vững chắc.
+              </p>
+
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span class="lg-pill lg-pill--dark cascade-item" style="--ci: 0">Toán ≥ 7–8+ đ</span>
+                <span class="lg-pill lg-pill--dark cascade-item" style="--ci: 1">Làm chủ dòng tiền</span>
+                <span class="lg-pill lg-pill--dark cascade-item" style="--ci: 2; border-color: rgba(245,158,11,0.72); color: var(--pale-gold);">Doanh nghiệp +5y</span>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+              <div class="media-curtain" style="width: 100%; border-radius: 22px;">
+                <img
+                  src="assets/card_star.png"
+                  alt="Takanashi Hoshino Star"
+                  class="motive-star-card"
+                  data-lightbox-src="assets/card_star.png"
+                  data-lightbox-caption="Takanashi Hoshino — Tiến Triển Tương Lai"
+                />
+              </div>
+              <span class="lg-pill lg-pill--dark" style="border-color: rgba(56,189,248,0.6);">ABYDOS HIGH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 15: LỜI CẢM ƠN (CLOSING — Vũ Simp Hoshino × Takanashi Hoshino)
+         ===================================================================== -->
+    <section id="closing" class="section section--closing section--dark" data-section data-chapter="closing" data-surface="dark">
+      <div class="section-bg-media" data-parallax="0.12" style="background-image: url('assets/bg_closing.jpg');"></div>
+      <div class="section-scrim-center"></div>
+
+      <div class="container">
+        <div class="closing-inner">
+          <div class="closing-fpt-pill reveal" data-reveal="down">
+            <img src="assets/logo_fpt.png" alt="FPT POLYSCHOOL" />
+          </div>
+
+          <div class="closing-stage">
+            <img src="assets/hoshino_halo.png" alt="" class="closing-halo-bg halo-spin" aria-hidden="true" />
+
+            <!-- Left Medallion: Vũ -->
+            <div class="closing-medallion reveal" data-reveal="left" data-delay="1">
+              <div class="portrait-aura float-slow">
+                <img src="assets/vu_circle.png" alt="Vũ Simp Hoshino" />
+              </div>
+              <span class="nickname-badge" style="padding: 8px 18px;">Vũ Simp Hoshino</span>
+            </div>
+
+            <!-- Center Dark Liquid Glass Closing Card -->
+            <div id="closing-hero-card" class="lg-glass lg-glass--dark lg-sweep lg-tilt hud-frame closing-card reveal" data-reveal="zoom" data-delay="2">
+              <span class="sweep-beam" aria-hidden="true"></span>
+              <span class="hud-brackets" aria-hidden="true"></span>
+              <img src="assets/ico_sparkle_pink.png" alt="" style="width: 44px; height: 44px;" />
+              <h2 class="closing-title" data-typewriter data-tw-speed="42">XIN CẢM ƠN!</h2>
+              <div class="accent-bars">
+                <span class="accent-bar-cyan" style="width: 100px;"></span>
+                <span class="accent-bar-pink" style="width: 50px;"></span>
+              </div>
+              <p class="closing-sub" data-typewriter data-tw-speed="18" data-tw-delay="260">Chân thành cảm ơn vì đã quan tâm</p>
+
+              <div class="closing-actions">
+                <button type="button" id="celebrate-btn" class="btn-liquid-primary">
+                  Bắn pháo hoa cảm ơn ✨
+                </button>
+                <a href="#hero" class="btn-liquid-ghost">Về đầu trang ↑</a>
+              </div>
+            </div>
+
+            <!-- Right Medallion: Takanashi Hoshino -->
+            <div class="closing-medallion reveal" data-reveal="right" data-delay="1">
+              <div class="portrait-aura float-med">
+                <img src="assets/av_heart.png" alt="Takanashi Hoshino" />
+              </div>
+              <span class="lg-pill lg-pill--dark" style="padding: 8px 18px;">Takanashi Hoshino</span>
+            </div>
+          </div>
+
+          <div class="lg-glass lg-glass--dark closing-credit-bar reveal" data-reveal="up" data-delay="3">
+            Dư Lã Lâm Vũ (Vũ Simp Hoshino)   •   MSSV: TB02786   •   Lớp: PC2203   •   GV: Thầy Nguyễn Tấn Thành
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Liquid Glass Photo Lightbox Modal -->
+  <div id="photo-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <div class="lg-glass lg-glass--dark lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Đóng">✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+</body>
+</html>
